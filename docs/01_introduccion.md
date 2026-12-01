@@ -1,52 +1,63 @@
 # 1. Introducción
 
-### 1.1. Título del reto
+## 1.1. Título del reto
 
-Desarrollo de una plataforma colaborativa para compartir y descubrir lugares de pesca mediante geolocalización.
+**Worth It? – Desarrollo de una plataforma web social para fomentar el consumo responsable y la toma de decisiones de compra conscientes.**
 
-### 1.2. Contexto
+## 1.2. Contexto
 
-La pesca deportiva es una actividad que cuenta con una comunidad de aficionados que comparten experiencias, conocimientos y recomendaciones sobre diferentes lugares donde practicar esta actividad.
+En la actualidad, las compras forman parte de la vida cotidiana de las personas. Sin embargo, muchas decisiones de consumo están condicionadas por factores emocionales, impulsos momentáneos, publicidad o tendencias sociales, lo que puede llevar a realizar gastos innecesarios.
 
-En España existen numerosos lugares de pesca, algunos conocidos y otros menos frecuentados o de difícil acceso. Encontrar información sobre estos emplazamientos, conocer sus características y saber cómo llegar hasta ellos puede resultar complicado para muchos pescadores.
+Ante esta situación, surge la necesidad de fomentar una mayor reflexión antes de realizar una compra, valorando aspectos como la utilidad real del producto, su precio, la situación económica personal y las posibles alternativas disponibles.
 
-Actualmente, los pescadores pueden intercambiar información a través de diferentes medios, pero resulta interesante disponer de un espacio común especializado en compartir ubicaciones, rutas de acceso, fotografías y experiencias relacionadas exclusivamente con los lugares de pesca.
+En este contexto nace **Worth It?**, una propuesta de plataforma web social dirigida al público general, cuyo propósito es ayudar a las personas a tomar decisiones de compra más conscientes mediante la participación y colaboración de otros usuarios.
 
-El proyecto se plantea inicialmente para el ámbito geográfico de España y está dirigido a personas aficionadas a la pesca que quieran descubrir nuevos lugares y compartir sus conocimientos con otros miembros de la comunidad.
+La plataforma permitirá que los usuarios registrados compartan productos que están pensando adquirir, expliquen los motivos de su decisión y reciban opiniones de la comunidad mediante votaciones y comentarios. También podrán incorporar alternativas de compra para facilitar la comparación entre diferentes opciones.
 
-### 1.3. Problemática o necesidad
+Además, Worth It? pretende incorporar un componente educativo que contribuya a desarrollar hábitos de consumo responsable y una mayor conciencia sobre la gestión del dinero.
 
-Actualmente, muchos aficionados a la pesca deportiva encuentran dificultades a la hora de descubrir nuevos lugares donde practicar esta actividad. Existen numerosos emplazamientos de pesca poco conocidos que pueden pasar desapercibidos para otros pescadores, lo que limita las posibilidades de descubrir nuevas zonas.
+## 1.3. Problemática o necesidad
 
-Otra de las dificultades aparece cuando se intenta acceder a determinados lugares de pesca. Algunos spots se encuentran en zonas de difícil acceso, caminos poco transitados o emplazamientos para los que las aplicaciones de navegación convencionales no siempre ofrecen indicaciones suficientemente precisas para llegar hasta el destino.
+Uno de los problemas habituales en la sociedad actual es la realización de compras impulsivas sin reflexionar previamente sobre su verdadera necesidad o sobre las consecuencias económicas que pueden tener.
 
-Además, la información disponible sobre los diferentes lugares de pesca puede encontrarse dispersa, dificultando la comparación entre distintas ubicaciones. Conocer las experiencias de otros pescadores, consultar fotografías, valorar las características de cada lugar y disponer de opiniones de personas que ya lo han visitado puede resultar complicado.
+En muchas ocasiones, las personas se dejan llevar por sus emociones, deseos momentáneos, publicidad o influencia social, sin valorar si realmente necesitan el producto, si pueden permitirse ese gasto o si existen otras alternativas que se ajusten mejor a sus necesidades.
 
-Por todo ello, se identifica la necesidad de facilitar el intercambio de información entre pescadores y mejorar el acceso al conocimiento sobre diferentes lugares de pesca.
+Esta situación puede provocar gastos innecesarios, decisiones económicas poco meditadas y dificultades para mantener unos hábitos de consumo responsables.
 
-### 1.4. Objetivos
+Por otro lado, antes de realizar una compra importante, muchas personas no disponen de un espacio específico donde puedan exponer sus dudas, comparar diferentes opciones y recibir opiniones de otros consumidores que les ayuden a reflexionar sobre su decisión.
 
-**Objetivo general**
+Por tanto, se identifica la necesidad de disponer de un espacio de participación e intercambio de opiniones que fomente el pensamiento crítico antes de realizar una compra.
 
-Desarrollar una plataforma colaborativa dirigida a la comunidad de pescadores en España que permita descubrir, compartir y consultar lugares de pesca, facilitando información sobre sus ubicaciones, rutas de acceso y experiencias de otros usuarios.
+La finalidad es ayudar a las personas a diferenciar entre lo que realmente necesitan y aquello que desean adquirir por impulso, favoreciendo decisiones de consumo más racionales y conscientes.
 
-**Objetivos específicos**
+## 1.4. Objetivos
 
-1. Permitir la consulta de diferentes lugares de pesca dentro del territorio español, incluso sin necesidad de registrarse.
-2. Facilitar la localización geográfica de los spots mediante un mapa interactivo.
-3. Permitir compartir rutas e indicaciones para acceder a lugares de pesca, especialmente aquellos de difícil acceso.
-4. Facilitar la publicación de fotografías de los lugares y de las capturas realizadas.
-5. Incorporar un sistema de reseñas, comentarios y valoraciones mediante una puntuación de entre una y cinco estrellas.
-6. Permitir a los usuarios registrados publicar nuevos spots y participar en la comunidad.
-7. Ofrecer la posibilidad de realizar publicaciones de forma anónima, sin mostrar públicamente la identidad del autor.
-8. Incorporar un sistema de notificación de incidencias ambientales que permita a los usuarios registrados informar sobre problemas como acumulación de basura, contaminación o vertidos, adjuntando fotografías y la ubicación correspondiente para que otros usuarios puedan consultar estos avisos.
+### Objetivo general
 
-### 1.5. Interesados
+Desarrollar una plataforma web social que fomente el consumo responsable y la toma de decisiones económicas conscientes, permitiendo a los usuarios compartir sus intenciones de compra, comparar alternativas y recibir valoraciones de una comunidad.
+
+### Objetivos específicos
+
+- Implementar un sistema de registro e inicio de sesión para gestionar el acceso de los usuarios a la plataforma.
+- Desarrollar perfiles de usuario que permitan mostrar información pública y controlar la privacidad de los datos personales.
+- Permitir la creación de publicaciones sobre productos o servicios que los usuarios estén pensando adquirir.
+- Incorporar la posibilidad de establecer publicaciones públicas o privadas.
+- Facilitar que los usuarios expliquen los motivos de sus decisiones de compra y compartan voluntariamente información sobre su presupuesto o situación económica.
+- Implementar un apartado específico para añadir y comparar alternativas de compra, incluyendo sus precios y características.
+- Desarrollar un sistema de votaciones que permita valorar si una compra merece la pena y seleccionar las alternativas más interesantes.
+- Incorporar un sistema de comentarios para facilitar el intercambio de opiniones, consejos y experiencias entre los usuarios.
+- Crear un historial personal que permita consultar las decisiones de compra realizadas, descartadas o pendientes.
+- Incorporar estadísticas personales que permitan realizar un seguimiento del ahorro estimado al descartar determinadas compras.
+- Fomentar hábitos de consumo responsable mediante la reflexión colectiva y el análisis de las decisiones económicas.
+
+## 1.5. Interesados
+
+Los interesados son las personas o grupos que tienen relación con el proyecto, utilizan la plataforma o pueden verse beneficiados por su funcionamiento.
 
 | Interesado | Relación con el proyecto | Necesidad principal |
 |---|---|---|
-| Pescadores registrados | Usuarios que publican spots y participan en la comunidad | Compartir lugares, rutas, experiencias e incidencias |
-| Pescadores visitantes | Usuarios que consultan la plataforma sin registrarse | Descubrir lugares y consultar información |
-| Administrador de la plataforma | Responsable de gestionar y supervisar la aplicación | Mantener el correcto funcionamiento y moderar contenidos |
-| Comunidad de pescadores | Colectivo al que se dirige el proyecto | Disponer de información compartida sobre lugares de pesca |
-| Administraciones y organismos medioambientales | Entidades relacionadas con la gestión y conservación de los espacios naturales | Conocer posibles incidencias ambientales y proteger los espacios naturales |
+| Usuarios registrados | Personas que utilizan Worth It? para compartir sus decisiones de compra y participar en la comunidad. | Recibir opiniones, comparar alternativas y tomar decisiones de compra más conscientes. |
+| Usuarios visitantes | Personas que conocen la plataforma y pueden interesarse por su funcionamiento. | Conocer la finalidad de la plataforma y sus posibilidades. |
+| Comunidad de usuarios | Conjunto de personas que participan mediante votaciones, comentarios y recomendaciones. | Disponer de un espacio donde intercambiar opiniones y experiencias sobre decisiones de compra. |
+| Administrador de la plataforma | Responsable de gestionar los usuarios, supervisar el funcionamiento y mantener el correcto uso de la plataforma. | Gestionar la plataforma, mantener su seguridad y garantizar un entorno adecuado para los usuarios. |
+| Desarrollador del proyecto | Responsable del diseño, desarrollo, configuración y mantenimiento de Worth It? | Crear una plataforma funcional, segura y correctamente documentada. |
