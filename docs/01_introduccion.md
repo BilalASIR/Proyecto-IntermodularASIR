@@ -61,3 +61,7 @@ Los interesados son las personas o grupos que tienen relación con el proyecto, 
 | Comunidad de usuarios | Conjunto de personas que participan mediante votaciones, comentarios y recomendaciones. | Disponer de un espacio donde intercambiar opiniones y experiencias sobre decisiones de compra. |
 | Administrador de la plataforma | Responsable de gestionar los usuarios, supervisar el funcionamiento y mantener el correcto uso de la plataforma. | Gestionar la plataforma, mantener su seguridad y garantizar un entorno adecuado para los usuarios. |
 | Desarrollador del proyecto | Responsable del diseño, desarrollo, configuración y mantenimiento de Worth It? | Crear una plataforma funcional, segura y correctamente documentada. |
+
+## Nota de desarrollo
+
+Este proyecto se desarrollará progresivamente como parte del Proyecto Intermodular de 2.º de ASIR.
